@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       QUICK EDIT GUIDE
+       Search this file for the words "EDIT HERE" to find every
+       place you are meant to change.
+
+       1. Page title & description ........ just below
+       2. Your name (header + footer) ..... "EDIT HERE: name"
+       3. Home ............................ <section id="home">
+       4. About ........................... <section id="about">
+       5. Projects ........................ <section id="projects">
+       6. Gallery ......................... <section id="gallery">
+       7. Contact & social links .......... <footer id="contact">
+
+       Using your own images:
+       Create a folder called "images" next to this file, drop your
+       pictures in it, then replace the web address in src="..."
+       with a path such as src="images/my-photo.jpg".
+       ============================================================ -->
+
+  <!-- EDIT HERE: page title and search-engine description -->
+  <title>Matthew Eustace | Designer and User Researcher</title>
+  <meta name="description" content="Portfolio of Matthew Eustace, a designer and UX Researcher building clear, fast, accessible websites.">
+  <meta name="theme-color" content="#eef1f4">
+
+  <!-- Tiny emoji favicon. EDIT HERE: swap the emoji, or link your own favicon file. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%80%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts load from Google Fonts. If they are blocked or offline,
+       the site falls back to your device's built-in fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+
+  <!-- Marks the page as "JavaScript available" so the mobile menu can collapse. -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ====================== HEADER / NAVIGATION ====================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <!-- EDIT HERE: name -->
+      <a class="brand" href="#home">Matthew Eustace</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#gallery">Gallery</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="case-study.html">Case Studies</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+    <section id="JHU" class="section" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="projects-title">Featured projects</h2>
+          <!-- EDIT HERE: intro line -->
+          <p>A few recent projects, with the tools I used and links to see more.</p>
+        </div>
+
+        <div class="projects-list">
+
+          <!-- ----------------------------------------------------------
+               PROJECT TEMPLATE
+               To ADD a project: copy everything from <article> to </article>
+               and paste it below the last project, then edit the text.
+               To REMOVE a project: delete its <article>...</article> block.
+               Images alternate left and right automatically.
+               ---------------------------------------------------------- -->
+          <article class="project">
+            <figure class="project-media">
+              <!-- EDIT HERE: project image and description -->
+              <img src="images/JHUcover.png"
+                   alt="Screenshot of the opening splash screen of the JHU website"
+                   width="1200" height="800" loading="lazy">
+              <img src="images/heatmap.png"
+              alt="Screenshot of the heatmap we developed"
+              width="1200" height="800" loading="lazy">  
+              <img src="images/JHU-litreview.png"
+              alt="Screenshot of the research we did"
+              width="1200" height="800" loading="lazy">
+              <img src="images/JHU-bargraph.png"
+              alt="Screenshot of a bar graph we made"
+              width="1200" height="800" loading="lazy"> 
+              <img src="images/storybord.png"
+              alt="the storybord for the PSA"
+              width="1200" height="800" loading="lazy">    
+              <video autoplay muted loop>
+                <source src="jhumovie.mp4" type="video/mp4" alt="The PSA we produced">
+              </video>
+            <div class="video-caption">
+            </div>
+            </figure>
+            <div class="project-body">
+              <!-- EDIT HERE: title -->
+              <h2>Every Prompt Has A Price</h2>
+              <h6>Done With Our Sponsor At Johns Hopkins University</h6>
+              <!-- EDIT HERE: description -->
+              <p>
+               To describe what we have accomplished let’s start with the scope of the team’s project. We wanted to focus on hyper scale data centers. We seek to answer questions about individual impacts of AI usage and the environmental impacts of hyper-scale data centers. Another focus was on the impact that the data cents would have on the power grids and prices of the communities which they reside with the hope of amplifying and highlighting discrepancies for a larger audience. 
+              </p>
+              <h4>From This We Developed 3 Goals</h4>
+              <ul>
+                <li>Creating a design that provides transparency for AI users and the consequences affecting the environment due to both the rampant usage of AI tools as well as the data centers running them.</li>
+                <li>Researching how AI’s environmental footprint has evolved and its growing integration into daily life.</li>
+                <li>Utilizing both narrative and visual storytelling to properly convey this information to the general public.</li>
+              </ul>
+              <p>To achieve these goals This project was split into 3 phases</p>
+                <h5>Phase 1</h5>
+                <p> 
+                Literature review and comparative analysis. To accomplish this end, we used academic sources retrieved heavily from the JStore archive.  We then synthesized the data into useable categories in the form of artifactual intelligence, data centers, environmental impact, energy consumption, water usage and carbon emissions. We took this and consolidated it onto a FigJam board.
+                </p>
+                <h5>Phase 2</h5>
+                <p>
+                This phase had involved us receiving data directly from the population of on their AI use. To achieve this end, we utilized a survey developed on the Qualtrics platform and distributed via in person requests, through QR codes in flyers, and through posts in the Purdue Polytech GroupMe. This was not the only primary data that was acquired, we also conducted expert interviews with subject matter experts (SMEs). We were able to get in touch with these experts at Johns Hopkins University through our sponsor.
+                </p>
+                <h5>Phase 3</h5>
+                <p>
+                  This phase involved us building 2 deliverables to achieve this we had split our team. The first deliverable handled by team A was an immersive website to show the impacts of AI usage. The second deliverable handled by team B was to produce a short video meant to increase transparency to AIs side effects.
+                </p>
+                <h5>Team A</h5>
+                <p>
+                  For the development of the website using the data acquired during phase one we started with a whiteboard session to discuss how to format the content and incorporate the data we had learned in phase one and two. From this whiteboard session we then started to build our wireframes. These were constructed on Figma, and the user flow was prototyped on FigJam.   After the wireframes were complete, we started to build the visualizations using the data we got from the survey and the secondary sources. The visualizations include bar graphs, KPI’s, and a heat map that shows datacenters placed against scarce water regions in the US. One the visualizations were finished we then built the site and launched It.
+                  Website is linked below
+                </p>
+                <h5>Team B</h5>
+                <p>
+                 For the short film the team had started with the establishment of several user personas these were to represent the various types of AI users. For our project we had three the first was a professor using AI to build a site the second was a child watching AI generated short form content the third was a student using it to study. After this storyboarding started team b had put out the sequences that the events of the film would take place in. After the process of storyboarding was complete, we then moved on to filming.   
+                </p>
+              <!-- EDIT HERE: technologies, one <li> each -->
+              <ul class="tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Figma</li>
+              </ul>
+              <!-- EDIT HERE: links. Change href="#" to the real web address.
+                   Delete a link you don't need. -->
+              <p class="link-row">
+                <a href="https://nubelander.github.io/CGT/">Live site<span class="sr-only"> for John Hopkins University site</span></a>
+                <a href="https://docs.google.com/document/d/1ZrB_Td1TJfdcM_NQUujtVOMy6XZlyeJBAN419Czgzjw/edit?usp=sharing">Documentation<span class="sr-only"> for John Hopkins University site</span></a>
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section id="Allied" class="section" aria-labelledby="projects-title">
+          <article class="project">
+            <figure class="project-media">
+              <img src="https://picsum.photos/seed/project-two/1200/800"
+                   alt="Pages from the Field Notes journaling app showing a calendar and a note"
+                   width="1200" height="800" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <h3>Field Notes journal</h3>
+              <p>
+                A distraction-free journaling app that works offline. I designed the interface
+                and built the writing, search and export features.
+              </p>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Figma</li>
+                <li>TypeScript</li>
+                <li>IndexedDB</li>
+              </ul>
+              <p class="link-row">
+                <a href="#">Live site<span class="sr-only"> for Field Notes journal</span></a>
+                <a href="#">Case study<span class="sr-only"> for Field Notes journal</span></a>
+              </p>
+            </div>
+          </article>
+        </section>
+        <section id="third-thing" class="section" aria-labelledby="projects-title">
+          <article class="project">
+            <figure class="project-media">
+              <img src="https://picsum.photos/seed/project-three/1200/800"
+                   alt="A trail map with route markers and elevation profile"
+                   width="1200" height="800" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <h3>Atlas trail guide</h3>
+              <p>
+                A community-edited guide to regional hiking trails, with printable maps and
+                clear difficulty ratings that pass WCAG AA contrast requirements.
+              </p>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Design system</li>
+                <li>Accessibility</li>
+                <li>Leaflet</li>
+              </ul>
+              <p class="link-row">
+                <a href="#">Live site<span class="sr-only"> for Atlas trail guide</span></a>
+              </p>
+            </div>
+          </article>
+
+          <!-- Paste new projects above this line -->
+        </div>
+      </div>
+    </section>
+  <footer id="contact" class="site-footer" aria-labelledby="contact-title">
+    <div class="wrap footer-inner">
+      <div>
+        <h2 id="contact-title">Let's work together</h2>
+        <!-- EDIT HERE: message -->
+        <p>Have a project in mind or just want to say hello? Send me an email.</p>
+        <!-- EDIT HERE: email address (change it in BOTH places) -->
+        <p><a class="email-link" href="mailto:matthew.eustace5@gmail.com">matthew.eustace5@gmail.com</a></p>
+      </div>
+
+      <!-- EDIT HERE: social links. Delete any you don't use. -->
+      <ul class="social">
+        <li><a href="#">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mattheweustace/">LinkedIn</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+
+    <div class="wrap footer-base">
+      <!-- EDIT HERE: name. The year updates automatically. -->
+      <p>&copy; <span id="year">2026</span> Matthew Eustace</p>
+      <p><a href="case-study.html">Back to top</a></p>
+    </div>
+  </footer>
+</body>

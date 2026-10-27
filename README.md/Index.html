@@ -1,1 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <!-- ============================================================
+       QUICK EDIT GUIDE
+       Search this file for the words "EDIT HERE" to find every
+       place you are meant to change.
+
+       1. Page title & description ........ just below
+       2. Your name (header + footer) ..... "EDIT HERE: name"
+       3. Home ............................ <section id="home">
+       4. About ........................... <section id="about">
+       5. Projects ........................ <section id="projects">
+       6. Gallery ......................... <section id="gallery">
+       7. Contact & social links .......... <footer id="contact">
+
+       Using your own images:
+       Create a folder called "images" next to this file, drop your
+       pictures in it, then replace the web address in src="..."
+       with a path such as src="images/my-photo.jpg".
+       ============================================================ -->
+
+  <!-- EDIT HERE: page title and search-engine description -->
+  <title>Matthew Eustace | Designer and User Researcher</title>
+  <meta name="description" content="Portfolio of Matthew Eustace, a designer and UX Researcher building clear, fast, accessible websites.">
+  <meta name="theme-color" content="#eef1f4">
+
+  <!-- Tiny emoji favicon. EDIT HERE: swap the emoji, or link your own favicon file. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%80%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts load from Google Fonts. If they are blocked or offline,
+       the site falls back to your device's built-in fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+
+  <!-- Marks the page as "JavaScript available" so the mobile menu can collapse. -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ====================== HEADER / NAVIGATION ====================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <!-- EDIT HERE: name -->
+      <a class="brand" href="#home">Matthew Eustace</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html #home">Home</a></li>
+          <li><a href="index.html #about">About</a></li>
+          <li><a href="index.html #projects">Projects</a></li>
+          <li><a href="index.html #gallery">Gallery</a></li>
+          <li><a href="index.html #contact">Contact</a></li>
+          <li><a href="case-study.html">Case Studies</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================ HOME ============================ -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+
+        <div class="hero-copy">
+          <!-- EDIT HERE: headline -->
+          <h1 id="hero-title">I design and build calm, useful websites.</h1>
+
+          <!-- EDIT HERE: short introduction -->
+          <p class="hero-lead">
+            Hi, I'm Matthew Eustace. I help teams and companies turn rough ideas
+            into solutions and accessible websites.
+          </p>
+
+          <!-- EDIT HERE: button text and where each button goes (href) -->
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See my projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <!-- EDIT HERE: profile photo (src) and its description (alt).
+             Delete this whole <figure> if you don't want a photo. -->
+        <figure class="hero-photo">
+          <img
+            src="https://picsum.photos/seed/portrait-placeholder/760/950"
+            alt="Portrait of Matthew Eustace"
+            width="760" height="950">
+        </figure>
+
+      </div>
+    </section>
+
+
+    <!-- ============================ ABOUT =========================== -->
+    <section id="about" class="section section--alt" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+
+        <!-- Left column: your story -->
+        <div class="about-story">
+          <h2 id="about-title">About me</h2>
+
+          <!-- EDIT HERE: biography. Add or remove <p> paragraphs freely. -->
+          <p>
+            I'm a designer and UX Researcher with 1.5 years of experience doing projects
+            for corprate collaberators through the Purdue User Experience Studio. I like projects where
+            clear writing, Deep research and importent stratagy desisions are present.
+          </p>
+          <p>
+            Before going into projects put in the work in my classes, where I learned to
+            move from research to prototypes quickly,document my findings,and use AI to boost 
+            my ideation speed. Outside of work you'll find me
+            wdoing stuff with sustainable energy club, trying to improve my aim at the gun range, and slowly improving my cooking.
+          </p>
+
+          <!-- EDIT HERE: quick facts. Each <dt> is a label, each <dd> is its value. -->
+          <dl class="facts">
+            <div><dt>Based in</dt><dd>Port Washington, New York, USA</dd></div>
+            <div><dt>Focus</dt><dd>Websites, design systems, accessibility,User research, Product stratagy </dd></div>
+            <div><dt>Availability</dt><dd>Open to new projects  now</dd></div>
+          </dl>
+        </div>
+
+        <!-- Right column: skills, experience, education -->
+        <div class="about-details">
+
+          <div class="about-group">
+            <h3>Skills</h3>
+            <!-- EDIT HERE: one <li> per skill -->
+            <ul class="tags">
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>Accessibility</li>
+              <li>UX design</li>
+              <li>Figma</li>
+              <li>Documentation</li>
+              <li>User research</li>
+              <li>User Interviws</li>
+            </ul>
+          </div>
+
+          <div class="about-group">
+            <h3>Experience</h3>
+            <!-- EDIT HERE: one <li> per job. Copy a whole <li>...</li> block to add another. -->
+            <ol class="entries">
+              <li>
+                <p class="entry-title">Purdue User Experience Design Studio</p>
+                <p class="entry-meta">2026 to now</p>
+                <p>Websites and brand work for sponsors these are corprate entities and universites.</p>
+              </li>
+              <li>
+                <p class="entry-title">Sustainable Solutions</p>
+                <p class="entry-meta">Sustainable Energy Club, 2026 to now</p>
+                <p>Reasearch and document the cost and viability of solar projects in the local laffyette area.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="about-group">
+            <h3>Education</h3>
+            <!-- EDIT HERE: one <li> per school or course -->
+            <ol class="entries">
+              <li>
+                <p class="entry-title">BS in UX Design</p>
+                <p class="entry-meta">Purdue University, 2025 to 2029</p>
+              </li>
+              <li>
+                <p class="entry-title">Minor in Psychology and Marketing</p>
+                <p class="entry-meta">Purdue University, 2025 to 2029</p>
+              </li>
+            </ol>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================== PROJECTS ========================= -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="projects-title">Featured projects</h2>
+          <!-- EDIT HERE: intro line -->
+          <p>A few recent projects, with the tools I used and links to see more.</p>
+        </div>
+
+        <div class="projects-list">
+
+          <!-- ----------------------------------------------------------
+               PROJECT TEMPLATE
+               To ADD a project: copy everything from <article> to </article>
+               and paste it below the last project, then edit the text.
+               To REMOVE a project: delete its <article>...</article> block.
+               Images alternate left and right automatically.
+               ---------------------------------------------------------- -->
+          <article class="project">
+            <figure class="project-media">
+              <!-- EDIT HERE: project image and description -->
+              <img src="images/JHUcover.png"
+                   alt="Screenshot of the JHU website on laptop"
+                   width="1200" height="800" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <!-- EDIT HERE: title -->
+              <h3>Evry prompt has a price</h3>
+              <!-- EDIT HERE: description -->
+              <p>
+                A Public service announcement for Johns Hopkins University. Made to improve transparency 
+                abount impacts of AI usage 
+                consists of both a site and a short film, work got continued by sponsors team 
+                and has been submitted to JHU Data Science and AI Institute Fall 2026 Symposium.
+              </p>
+              <!-- EDIT HERE: technologies, one <li> each -->
+              <ul class="tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Figma</li>
+              </ul>
+              <!-- EDIT HERE: links. Change href="#" to the real web address.
+                   Delete a link you don't need. -->
+              <p class="link-row">
+                <a href="https://nubelander.github.io/CGT/">Live site<span class="sr-only"> for Johns Hopkins University site</span></a>
+                <a href="case-study.html#JHU">Case study<span class="sr-only"> for Johns Hopkins University site</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="project-media">
+              <img src="https://picsum.photos/seed/project-two/1200/800"
+                   alt="Pages from the Field Notes journaling app showing a calendar and a note"
+                   width="1200" height="800" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <h3>Allied Help Desk</h3>
+              <p>
+                An internel help desk made in the Jira framework. The team and I produced recomendations 
+                to improve the user flow and made low fi mock ups to guide further development.
+              </p>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Figma</li>
+                <li>Jira</li>
+              </ul>
+              <p class="link-row">
+                <a href="#">Live site<span class="sr-only"> for Field Notes journal</span></a>
+                <a href="case-study.html#Allied">Case study<span class="sr-only"> for Field Notes journal</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="project-media">
+              <img src="https://picsum.photos/seed/project-three/1200/800"
+                   alt="A trail map with route markers and elevation profile"
+                   width="1200" height="800" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <h3>Atlas trail guide</h3>
+              <p>
+                A community-edited guide to regional hiking trails, with printable maps and
+                clear difficulty ratings that pass WCAG AA contrast requirements.
+              </p>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Design system</li>
+                <li>Accessibility</li>
+                <li>Leaflet</li>
+              </ul>
+              <p class="link-row">
+                <a href="#">Live site<span class="sr-only"> for Atlas trail guide</span></a>
+              </p>
+            </div>
+          </article>
+
+          <!-- Paste new projects above this line -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================ GALLERY ========================= -->
+    <section id="gallery" class="section section--alt" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="gallery-title">Gallery</h2>
+          <!-- EDIT HERE: intro line -->
+          <p>Photos and sketches from my travels and my desk. Select any image to enlarge it.</p>
+        </div>
+
+        <div class="gallery" id="gallery-grid">
+
+          <!-- ----------------------------------------------------------
+               GALLERY ITEM TEMPLATE
+               To ADD an image: copy one <figure>...</figure> block and paste it
+               below the last one. Then edit:
+                 - href ..... the large version of the image (opens in the viewer)
+                 - src ...... the smaller preview shown on the page
+                               (the same file works if you only have one)
+                 - alt ...... a short description for screen readers
+                 - width/height ... the image's real size (prevents page jumps)
+                 - figcaption ..... the caption shown under the image
+               To REMOVE an image: delete its <figure>...</figure> block.
+               The viewer and arrow-key navigation update automatically.
+               ---------------------------------------------------------- -->
+          <figure class="gallery-item">
+            <a class="gallery-open" href="images/JHUcover.png">
+              <img src="images/JHUcover.png"
+                   alt="Screenshot of the opening splash screen of the JHU website"
+                   width="700" height="875" loading="lazy">
+            </a>
+            <figcaption>Screenshot of the opening splash screen of the JHU website.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a class="gallery-open" href="images/heatmap.png">
+              <img src="images/heatmap.png"
+                   alt="the heatmap we developed"
+                   width="700" height="467" loading="lazy">
+            </a>
+            <figcaption>the heatmap we developed.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a class="gallery-open" href="images/JHU-litreview.png">
+              <img src="images/JHU-litreview.png"
+                   alt="the research we did for JHU"
+                   width="700" height="700" loading="lazy">
+            </a>
+            <figcaption>the litriture review we did for JHU.We aquired much of the information from Jstore</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a class="gallery-open" href="images/kpi.png">
+              <img src="images/kpi.png"
+                   alt="KPI we made for JHU"
+                   width="700" height="933" loading="lazy">
+            </a>
+            <figcaption>KPI we made for JHU.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a class="gallery-open" href="images/JHUservay.png">
+              <img src="images/JHUservay.png"
+                   alt="JHU servay results"
+                   width="700" height="467" loading="lazy">
+            </a>
+            <figcaption>The results of the servay we distributed to the purdue student body.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a class="gallery-open" href="images/storybord.png">
+              <img src="images/storybord.png"
+                   alt="Printed color swatches pinned to a wall"
+                   width="700" height="919" loading="lazy">
+            </a>
+            <figcaption>The storybord we used to guide the production of our short film.
+              (can see under case study)</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a class="gallery-open" href="images/solar.png">
+              <img src="images/solar.png"
+                   alt="A set of solar pannels"
+                   width="700" height="525" loading="lazy">
+            </a>
+            <figcaption>A solar power setup that I helped make with the sustainable energy club</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <a class="gallery-open" href="images/JHU-info-architecture.png">
+              <img src="images/JHU-info-architecture.png"
+                   alt="Fist info set up of the JHU project"
+                   width="700" height="887" loading="lazy">
+            </a>
+            <figcaption>the very first draft of the information for Johns Hopkins University.</figcaption>
+          </figure>
+
+          <!-- Paste new gallery items above this line -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================== CONTACT / FOOTER ======================== -->
+  <footer id="contact" class="site-footer" aria-labelledby="contact-title">
+    <div class="wrap footer-inner">
+      <div>
+        <h2 id="contact-title">Let's work together</h2>
+        <!-- EDIT HERE: message -->
+        <p>Have a project in mind or just want to say hello? Send me an email.</p>
+        <!-- EDIT HERE: email address (change it in BOTH places) -->
+        <p><a class="email-link" href="mailto:matthew.eustace5@gmail.com">matthew.eustace5@gmail.com</a></p>
+      </div>
+
+      <!-- EDIT HERE: social links. Delete any you don't use. -->
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/in/mattheweustace/">LinkedIn</a></li>
+      </ul>
+    </div>
+
+    <div class="wrap footer-base">
+      <!-- EDIT HERE: name. The year updates automatically. -->
+      <p>&copy; <span id="year">2026</span> Matthew Eustace</p>
+      <p><a href="#home">Back to top</a></p>
+    </div>
+  </footer>
+
+
+  <!-- ======================= IMAGE VIEWER =========================
+       You don't need to edit this. It shows enlarged gallery images. -->
+  <dialog id="lightbox" class="lightbox" aria-label="Enlarged image">
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lb-btn lb-close" type="button" aria-label="Close image">&times;</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous image">&#8249;</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Next image">&#8250;</button>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
